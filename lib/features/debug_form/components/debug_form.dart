@@ -8,7 +8,7 @@ import 'package:fff_app/core/app/components/form/radio/radio_form_field.dart';
 import 'package:fff_app/core/app/components/form/select/single_select_form_field.dart';
 import 'package:fff_app/core/utils/prefectures.dart';
 import 'package:fff_app/features/debug_form/models/debug_form_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DebugForm extends CustomForm<DebugFormModel> {
   const DebugForm({

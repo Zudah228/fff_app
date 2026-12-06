@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class OverflowDivider extends StatelessWidget {
   const OverflowDivider({super.key, this.height, this.thickness, this.color});

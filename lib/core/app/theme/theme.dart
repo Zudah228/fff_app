@@ -1,7 +1,7 @@
 import 'package:fff_app/core/app/theme/color_schemes.dart';
 import 'package:fff_app/core/app/theme/text_theme.dart';
 import 'package:figma_squircle/figma_squircle.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract final class AppThemeData {
   static ThemeData get light {

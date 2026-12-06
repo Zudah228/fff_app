@@ -3,7 +3,7 @@ import 'package:fff_app/core/app/components/route_animations/route_animations.da
 import 'package:fff_app/core/service/package_info/package_info_service.dart';
 import 'package:fff_app/features/debug/debug_page.dart';
 import 'package:fff_app/features/settings/components/setting_list_box.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 class SettingsPage extends ConsumerWidget {

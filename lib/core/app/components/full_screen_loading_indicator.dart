@@ -1,6 +1,6 @@
 import 'package:fff_app/core/app/components/snack_bar.dart';
 import 'package:fff_app/core/utils/logger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 全画面のローディング
 /// ref: https://zenn.dev/zudah228/articles/84d20cf5ff73f8

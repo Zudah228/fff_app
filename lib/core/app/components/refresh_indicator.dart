@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:async/async.dart';
 import 'package:custom_refresh_indicator/custom_refresh_indicator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class RefreshAndLoadingIndicator extends StatelessWidget {
   const RefreshAndLoadingIndicator({
@@ -159,7 +159,7 @@ class _AnimatedRefreshIndicatorState extends State<_AnimatedRefreshIndicator>
                       SizeTransition(
                         sizeFactor: _sizeAnimation,
                         axis: axis,
-                        axisAlignment: -1,
+                        alignment: const AlignmentDirectional(-1, -1),
                         child: indicator,
                       ),
                     ]
@@ -167,7 +167,10 @@ class _AnimatedRefreshIndicatorState extends State<_AnimatedRefreshIndicator>
                       SizeTransition(
                         sizeFactor: _sizeAnimation,
                         axis: axis,
-                        axisAlignment: 1,
+                        alignment: switch (axis) {
+                          Axis.horizontal => const AlignmentDirectional(1, -1),
+                          Axis.vertical => const AlignmentDirectional(-1, 1),
+                        },
                         child: indicator,
                       ),
                       Expanded(child: child),

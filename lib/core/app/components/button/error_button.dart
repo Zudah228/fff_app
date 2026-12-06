@@ -1,5 +1,5 @@
 import 'package:fff_app/core/app/components/button/primary_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ErrorButton extends StatelessWidget {
   const ErrorButton({super.key, required this.child, required this.onPressed});

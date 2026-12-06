@@ -1,5 +1,5 @@
 import 'package:fff_app/core/app/components/form/select/single_select_model_sheet.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SingleSelectValue<T> {
   const SingleSelectValue({required this.value, required this.label});

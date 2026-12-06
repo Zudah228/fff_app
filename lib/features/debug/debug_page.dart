@@ -3,7 +3,7 @@ import 'package:fff_app/core/app/components/separator.dart';
 import 'package:fff_app/features/debug/debug_color_page.dart';
 import 'package:fff_app/features/debug/debug_components_page.dart';
 import 'package:fff_app/features/debug_form/pages/debug_form_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DebugPage extends StatelessWidget {
   const DebugPage._();

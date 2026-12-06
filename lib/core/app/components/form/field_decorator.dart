@@ -1,5 +1,5 @@
 import 'package:fff_app/core/app/components/form/required_label.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FieldDecorator extends StatelessWidget {
   const FieldDecorator({

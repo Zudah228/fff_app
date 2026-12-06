@@ -10,7 +10,7 @@ import 'package:fff_app/core/app/components/form/radio/radio_form_field.dart';
 import 'package:fff_app/core/app/components/form/select/single_select_form_field.dart';
 import 'package:fff_app/core/app/components/snack_bar.dart';
 import 'package:fff_app/core/app/components/unfocused_gesture_detecter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DebugComponentsPage extends StatelessWidget {
   const DebugComponentsPage._();

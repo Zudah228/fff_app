@@ -1,6 +1,6 @@
 import 'package:fff_app/core/app/components/button/primary_button.dart';
 import 'package:fff_app/core/app/components/button/tertiary_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CommonDialog extends StatelessWidget {
   const CommonDialog({

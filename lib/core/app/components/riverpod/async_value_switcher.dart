@@ -1,5 +1,5 @@
 import 'package:fff_app/core/app/components/future/loading_indicator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:riverpod/riverpod.dart';
 
 class AsyncValueSwitcher<T> extends StatelessWidget {

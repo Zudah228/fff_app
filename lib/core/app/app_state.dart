@@ -1,6 +1,6 @@
 import 'package:fff_app/core/service/shared_preferences/shared_preferences_key.dart';
 import 'package:fff_app/core/service/shared_preferences/shared_preferences_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract class AppState {
   const AppState({

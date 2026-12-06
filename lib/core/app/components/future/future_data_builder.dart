@@ -1,5 +1,5 @@
 import 'package:fff_app/core/app/components/future/loading_indicator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FutureDataBuilder<T> extends StatefulWidget {
   const FutureDataBuilder({

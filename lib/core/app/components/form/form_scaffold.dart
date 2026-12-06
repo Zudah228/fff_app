@@ -2,7 +2,7 @@ import 'package:fff_app/core/app/components/button/tertiary_button.dart';
 import 'package:fff_app/core/app/components/expanded_single_child_scroll_view.dart';
 import 'package:fff_app/core/app/components/form/custom_form.dart';
 import 'package:fff_app/core/app/components/form/form_listener.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FormScaffold<T> extends StatefulWidget {
   const FormScaffold({

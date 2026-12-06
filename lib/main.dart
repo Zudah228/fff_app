@@ -6,7 +6,7 @@ import 'package:fff_app/core/locales/locale.dart';
 import 'package:fff_app/core/service/package_info/package_info_service.dart';
 import 'package:fff_app/core/service/shared_preferences/shared_preferences_service.dart';
 import 'package:fff_app/core/utils/riverpod/riverpod_log_observer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 void main() async {

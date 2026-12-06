@@ -3,7 +3,7 @@ import 'package:fff_app/core/app/components/future/loading_indicator.dart';
 import 'package:fff_app/core/app/components/refresh_indicator.dart';
 import 'package:fff_app/core/app/components/riverpod/async_value_switcher.dart';
 import 'package:fff_app/core/models/paginated_list.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 class PaginatedListView<T> extends StatelessWidget {

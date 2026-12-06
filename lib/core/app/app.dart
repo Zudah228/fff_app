@@ -3,9 +3,10 @@ import 'package:fff_app/core/app/components/full_screen_loading_indicator.dart';
 import 'package:fff_app/core/app/theme/theme.dart';
 import 'package:fff_app/core/app/global_keys.dart';
 import 'package:fff_app/features/home/pages/home_page.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter_localizations/flutter_localizations.dart'
+    hide GlobalCupertinoLocalizations, GlobalMaterialLocalizations;
 
 class MainApp extends StatelessWidget {
   const MainApp({super.key});

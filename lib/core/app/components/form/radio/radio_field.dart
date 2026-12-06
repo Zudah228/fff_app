@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class RadioValue<T> {
   const RadioValue({required this.value, required this.label});

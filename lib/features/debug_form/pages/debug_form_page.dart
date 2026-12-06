@@ -2,7 +2,7 @@ import 'package:fff_app/core/app/components/form/form_scaffold.dart';
 import 'package:fff_app/core/app/components/route_animations/route_animations.dart';
 import 'package:fff_app/features/debug_form/components/debug_form.dart';
 import 'package:fff_app/features/debug_form/models/debug_form_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 class DebugFormPage extends HookWidget {

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ButtonInner extends StatelessWidget {
   const ButtonInner({super.key, required this.label, required this.icon});

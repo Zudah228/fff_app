@@ -1,6 +1,6 @@
 import 'package:fff_app/core/app/components/route_animations/route_animations.dart';
 import 'package:fff_app/features/settings/pages/settings_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});

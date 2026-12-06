@@ -1,5 +1,5 @@
 import 'package:fff_app/core/app/components/separator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SettingListBox extends StatelessWidget {
   const SettingListBox({super.key, required this.children});
